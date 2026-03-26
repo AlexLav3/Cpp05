@@ -44,4 +44,4 @@ class Bureaucrat
 };
 
 //operator overload
-std::ostream& operator<<(std::ostream& out, const Bureaucrat& obj);
+std::ostream &operator<<(std::ostream &out, const Form &form);

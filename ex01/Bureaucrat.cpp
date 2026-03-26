@@ -73,3 +73,13 @@ const char *Bureaucrat::GradeTooLowException::what() const throw()
 {
     return "Grade too low";
 }
+
+std::ostream &operator<<(std::ostream &out, const Form &form)
+{
+    out << form.getName()
+        << ", signed: " << form.getSigned()
+        << ", grade to sign: " << form.getGradeToSign()
+        << ", grade to exec: " << form.getGradeToExc();
+    return out;
+}
+

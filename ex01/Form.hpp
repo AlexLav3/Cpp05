@@ -24,7 +24,7 @@ class Form {
     const std::string &getName() const;
     const bool &getSigned() const;
     const int &getGradeToSign() const;
-    const int &getGradeToExc() const;
+    int getGradeToExc() const;
 
     //exceptions
      class GradeTooHighException : public std::exception {

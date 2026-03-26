@@ -47,7 +47,7 @@ const std::string &Form::getName() const
 	return (this->name);
 }
 
-const int &Form::getGradeToExc() const
+int Form::getGradeToExc() const
 {
 	return (this->gradeToExc);
 }

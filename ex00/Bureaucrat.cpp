@@ -62,3 +62,8 @@ const char *Bureaucrat::GradeTooLowException::what() const throw()
 	return ("Grade too low");
 }
 
+std::ostream& operator<<(std::ostream& out, const Bureaucrat& obj)
+{
+    out << obj.getName() << ", bureaucrat grade " << obj.getGrade();
+    return out;
+}
